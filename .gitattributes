@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.mp4 binary
+fixtures/*.patch whitespace=-blank-at-eol
+modelbenchmark/wan22/reference/* -text whitespace=-blank-at-eof

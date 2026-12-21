@@ -1,0 +1,96 @@
+{
+  "repo": "nvidia/Qwen3.8-27B-NVFP4",
+  "revision": "482ca0f3832238542f8f5295dde86b5f22711d80",
+  "files": [
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "c0c686f9c38d70d179fb7b5f5aa7530bc913dda3",
+      "size": 8952
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "da0edbc058d6042ec194d2b2b32d387cd03aed89",
+      "size": 87506
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "a7aa1d4c0c810fe5ff734273172c674ef3200f54",
+      "size": 214
+    },
+    {
+      "rfilename": "hf_quant_config.json",
+      "blobId": "530c747d59149c638e581054ab39d0a961363d11",
+      "size": 53760
+    },
+    {
+      "rfilename": "model-00001-of-00003.safetensors",
+      "blobId": "65f8399f3e8af34149189e2f5b828b36ef967551",
+      "size": 9965652544,
+      "lfs": {
+        "sha256": "7d0fd155118901373eb0fd13ed3aae68f95be747bc205be72ebc41739c25ee80",
+        "size": 9965652544,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00003.safetensors",
+      "blobId": "ec838b14fcd673c58b923998fe34b0dafa316e79",
+      "size": 9985757064,
+      "lfs": {
+        "sha256": "98a7e9486baa860c792c9463a770cb9d017696bdd17606300a5b9334149f4c27",
+        "size": 9985757064,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00003.safetensors",
+      "blobId": "62707a037daa37c0c4e80ac289cda7501134be9f",
+      "size": 1970287672,
+      "lfs": {
+        "sha256": "0506ad35dc21469708e7813bd76c592cef08bd0317b4a1fe899745ebe2435271",
+        "size": 1970287672,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "146d8eb292e9ffbfe4865b665069784720e57662",
+      "size": 214866
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64",
+      "size": 390
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "33818c7f9e991ad735fd240209f4fa73e6c28c50",
+      "size": 1191
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "9328ce9c41e80f6dd7bc2c66d8ae1fc93bf87440",
+      "size": 12809320,
+      "lfs": {
+        "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "size": 12809320,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "77053000a771610a7c97f7b1f06fdb03aa357128",
+      "size": 1121
+    },
+    {
+      "rfilename": "video_preprocessor_config.json",
+      "blobId": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe",
+      "size": 385
+    },
+    {
+      "rfilename": "vocab.json",
+      "blobId": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+      "size": 6722759
+    }
+  ]
+}

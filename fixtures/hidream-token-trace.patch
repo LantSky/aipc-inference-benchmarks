@@ -1,0 +1,12 @@
+diff --git a/src/model/diffusion/hidream_o1.hpp b/src/model/diffusion/hidream_o1.hpp
+index b6939d8..93dc4e8 100644
+--- a/src/model/diffusion/hidream_o1.hpp
++++ b/src/model/diffusion/hidream_o1.hpp
+@@ -544,6 +544,7 @@ namespace HiDreamO1 {
+                     return {};
+                 }
+ 
++                LOG_INFO("AIPC prompt tokens: %zu", input_ids.size());
+                 std::vector<int32_t> input_ids_pad = input_ids;
+                 input_ids_pad.push_back(VISION_START_TOKEN_ID);
+                 input_ids_pad.insert(input_ids_pad.end(), target_image_len - 1, IMAGE_TOKEN_ID);

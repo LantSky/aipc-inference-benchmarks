@@ -1,0 +1,62 @@
+{
+  "model_revision": "5be7df9619b54f4e2667b2755bc6a756675b5cd7",
+  "prompt_index": 0,
+  "prompt": "a person swimming in ocean",
+  "reference_sha256": {
+    "vbench_prompts.txt": "88e27855fb8ebeebcaa3835d1a462751f8b6b9d5c499a7216d0dee5bc3ed3aff",
+    "fixed_latent.pt": "55b16771aff295da3978aef8075bfbe2d5d8b2d5eeaa36bd65cb73dc54e33e6f",
+    "inference_config.yaml": "3a6d906ca1670fe7876dd0d4187aae8020df594726807e915d7e393f1fd57917"
+  },
+  "config": {
+    "height": 720,
+    "width": 1280,
+    "num_frames": 81,
+    "fps": 16,
+    "sample_steps": 20,
+    "seed": 42,
+    "guidance_scale": 4.0,
+    "guidance_scale_2": 3.0,
+    "boundary_ratio": 0.875,
+    "negative_prompt": "vivid colors, overexposed, static, blurry details, subtitles, style,\nwork of art, painting, picture, still, overall grayish, worst quality,\nlow quality, JPEG artifacts, ugly, deformed, extra fingers, poorly drawn hands,\npoorly drawn face, deformed, disfigured, deformed limbs, fused fingers,\nstatic image, cluttered background, three legs, many people in the background,\nwalking backwards\n"
+  },
+  "image": "foxengineai/vllm-omni-gb10:latest@sha256:3bbce36a704b7bb15270836993a60cb2c4e37d81b4990988d9f96d83efa0d9fc",
+  "model_dtype": "torch.bfloat16",
+  "low_noise_dtype": "torch.bfloat16",
+  "text_encoder_dtype": "torch.bfloat16",
+  "vae_dtype": "torch.float32",
+  "scheduler": "UniPCMultistepScheduler",
+  "flow_shift": 3.0,
+  "runtime": {
+    "torch": "2.12.0.dev20260321+cu130",
+    "diffusers": "0.37.0",
+    "transformers": "4.57.6",
+    "accelerate": "1.12.0"
+  },
+  "gpu": "NVIDIA GB10",
+  "whole_system_idle_gib": 4.89257,
+  "load_s": 317.6746497980057,
+  "full_model_resident": true,
+  "warmup_s": 2.8331239350081887,
+  "prompt_and_denoise_s": 3925.1717915250047,
+  "decode_s": 66.92904094100231,
+  "frames_ready_s": 3992.100832466007,
+  "encode_s": 2.0877254649967654,
+  "end_to_end_s": 3994.1885579310037,
+  "vae_tiling": false,
+  "whole_system_peak_gib": 98.61613082885742,
+  "whole_system_peak_increase_gib": 93.72356082885742,
+  "whole_system_startup_peak_gib": 72.97987365722656,
+  "clip_swap_peak_gib": 1.300689697265625,
+  "torch_peak_allocated_gib": 83.57062768936157,
+  "torch_peak_reserved_gib": 88.947265625,
+  "video_probe": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "16/1",
+    "duration": "5.062500",
+    "nb_read_frames": "81"
+  },
+  "video_sha256": "4286e38014460fe9008afe0a438b109370771a470c254a7c4565e7ddf5a6cdba",
+  "sample_count": 1
+}

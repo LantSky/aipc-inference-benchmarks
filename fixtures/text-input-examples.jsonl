@@ -1,0 +1,8 @@
+{"scenario": "knowledge_qa", "messages": [{"role": "user", "content": "解释为什么相同模型在不同上下文长度下的首 token 延迟可能不同。用三句话回答。"}]}
+{"scenario": "instruction_following", "messages": [{"role": "user", "content": "将以下事项改写为 JSON 数组，每项含 owner 和 action 两个字段：小林测温度，小周检查磁盘。只输出 JSON。"}]}
+{"scenario": "long_context", "messages": [{"role": "user", "content": "记录 A：周一水温 21 度，流量 5 升/分钟。记录 B：周二传感器离线。记录 C：周三水温 22 度，流量 7 升/分钟。只用这些记录回答哪些天同时有水温和流量。"}]}
+{"scenario": "math_logic", "messages": [{"role": "user", "content": "三批请求分别有 5、8、7 条。第二批有两条失败。其他两批全部成功。计算总成功率，写出计算式。"}]}
+{"scenario": "coding", "messages": [{"role": "user", "content": "写一个 Python 函数，接收字符串列表，保留元素第一次出现的顺序并移除重复项。补充空列表示例。"}]}
+{"scenario": "general_agent", "messages": [{"role": "user", "content": "你需要安排三台机器依次运行同一测试，现有两小时和一个可轮换的供电插座。列出最少需要确认的环境参数和执行顺序。"}]}
+{"scenario": "search_agent", "messages": [{"role": "user", "content": "给出两条用于查找某推理框架官方版本变更记录的搜索式，并说明你会核对哪两个字段。"}]}
+{"scenario": "multilingual", "messages": [{"role": "user", "content": "把“实验完成后请归档运行参数和样本计数”分别翻译成英语和日语，每种语言占一行。"}]}

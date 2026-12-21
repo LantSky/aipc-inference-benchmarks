@@ -1,0 +1,47 @@
+{
+  "1024": {
+    "ttft_ms_median": 3363.0439970147563,
+    "ttft_visible_ms_median": 3363.0439970147563,
+    "tpot_ms_median": 67.94757704126971,
+    "gen_tps_median": 14.717228244836813,
+    "ssd_read_bytes_median": 41094021120.0,
+    "memory_peak_increase_gib_max": 4.6413002013554685,
+    "engine_cgroup_peak_gib_max": 1.0239334106445312,
+    "swap_used_delta_mib_max": 0.0,
+    "valid": 80,
+    "unique_status": {
+      "ok": 80
+    },
+    "decode_valid": 79
+  },
+  "4096": {
+    "ttft_ms_median": 5051.804690505378,
+    "ttft_visible_ms_median": 5051.804690505378,
+    "tpot_ms_median": 61.45713502085027,
+    "gen_tps_median": 16.271503701901086,
+    "ssd_read_bytes_median": 39036065792.0,
+    "memory_peak_increase_gib_max": 5.4412574765566415,
+    "engine_cgroup_peak_gib_max": 1.5127296447753906,
+    "swap_used_delta_mib_max": 0.0,
+    "valid": 80,
+    "unique_status": {
+      "ok": 80
+    },
+    "decode_valid": 79
+  },
+  "32768": {
+    "ttft_ms_median": 35221.173738988,
+    "ttft_visible_ms_median": 35221.173738988,
+    "tpot_ms_median": 72.24128726508697,
+    "gen_tps_median": 13.842499737449774,
+    "ssd_read_bytes_median": 161669560320.0,
+    "memory_peak_increase_gib_max": 6.486427306951171,
+    "engine_cgroup_peak_gib_max": 2.2201766967773438,
+    "swap_used_delta_mib_max": 0.0,
+    "valid": 80,
+    "unique_status": {
+      "ok": 80
+    },
+    "decode_valid": 79
+  }
+}

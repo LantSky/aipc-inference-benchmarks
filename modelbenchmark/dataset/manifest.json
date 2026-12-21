@@ -1,0 +1,339 @@
+{
+  "name": "performance",
+  "generated_at": "2026-11-16T12:13:30Z",
+  "builder": "tool/dataset/performance/build.py",
+  "seed": 42,
+  "targets_per_scenario": 10,
+  "buckets": {
+    "1k": 1024,
+    "4k": 4096,
+    "32k": 32768
+  },
+  "max_tokens": 50,
+  "min_completion_tokens_required": 50,
+  "reference_tokenizer": {
+    "path": "tokenizer/cl100k_base/tokenizer.json",
+    "sha256": "745dc2f8e2eb601a99627c0bef0c11fcb5bf8b311b74472c9b87184aa7c1a154"
+  },
+  "construction": {
+    "policy": "primary + filler",
+    "oversize": 2,
+    "content_tokens": {
+      "1k": 2048,
+      "4k": 8192,
+      "32k": 65536
+    },
+    "template_margin_tokens": 2,
+    "runtime_alignment": {
+      "mode": "trim+pad",
+      "target": "prompt tokens of the rendered chat request",
+      "tolerance_tokens": 0,
+      "skipped_on_mismatch": false,
+      "aligner": "src/modelbench/application/prompt_align.py"
+    }
+  },
+  "validation": {
+    "checks": [
+      "primary units complete and present at body start",
+      "evidence string present in primary for evidence-critical scenarios",
+      "max known-tokenizer(primary) + max known-tokenizer(task) + template <= bucket",
+      "body content tokens == bucket x oversize (reference tokenizer)",
+      "two user messages, no tools, 10 rows per cell"
+    ],
+    "tokenizer_probe": {
+      "models": [
+        "gemma-4-E4B-it-oQ4",
+        "google/gemma-4-E4B-it",
+        "mlx-community/MiniCPM-o-4_5-4bit",
+        "mlx-community/Qwen3.5-9B-MLX-4bit",
+        "mlx-community/Qwen3.8-27B-4bit",
+        "openbmb/MiniCPM-V-4.6",
+        "openbmb/MiniCPM-V-4.7-1B",
+        "openbmb/MiniCPM5-1B",
+        "openbmb/MiniCPM5-2B",
+        "qwen/qwen3.6-35B-A3B",
+        "qwen3.6-35B-A3B-oQ4"
+      ],
+      "fallback": {
+        "en": 1.25,
+        "zh": 0.85,
+        "multi": 1.25
+      }
+    },
+    "evidence_rows": 40
+  },
+  "sources": {
+    "reference_tokenizer": "tokenizer/cl100k_base/tokenizer.json",
+    "cells": {
+      "knowledge_qa/1k": "hotpotqa",
+      "knowledge_qa/4k": "hotpotqa",
+      "knowledge_qa/32k": "longbench_pro:T3",
+      "instruction_following/1k": "vcsum+multi_if",
+      "instruction_following/4k": "vcsum+multi_if",
+      "instruction_following/32k": "vcsum+multi_if",
+      "long_context/1k": "longbench_pro:T4",
+      "long_context/4k": "longbench_pro:T4",
+      "long_context/32k": "longbench_pro:T4",
+      "math_logic/1k": "aime_2026+math_500",
+      "math_logic/4k": "aime_2026+math_500",
+      "math_logic/32k": "aime_2026+math_500",
+      "coding/1k": "humaneval",
+      "coding/4k": "longbench_v1:lcc",
+      "coding/32k": "longbench_v1:lcc+repobench",
+      "general_agent/1k": "bfcl_v4",
+      "general_agent/4k": "bfcl_v4",
+      "general_agent/32k": "bfcl_v4",
+      "search_agent/1k": "hotpotqa",
+      "search_agent/4k": "hotpotqa",
+      "search_agent/32k": "longbench_pro:T1+T5",
+      "multilingual/1k": "global_mmlu",
+      "multilingual/4k": "global_mmlu",
+      "multilingual/32k": "global_mmlu"
+    }
+  },
+  "cells": {
+    "knowledge_qa/1k": {
+      "rows": 10,
+      "dataset": "hotpotqa",
+      "langs": [
+        "en"
+      ]
+    },
+    "knowledge_qa/4k": {
+      "rows": 10,
+      "dataset": "hotpotqa",
+      "langs": [
+        "en"
+      ]
+    },
+    "knowledge_qa/32k": {
+      "rows": 10,
+      "dataset": "longbench_pro:T3",
+      "langs": [
+        "zh"
+      ]
+    },
+    "instruction_following/1k": {
+      "rows": 10,
+      "dataset": "vcsum+multi_if",
+      "langs": [
+        "zh"
+      ]
+    },
+    "instruction_following/4k": {
+      "rows": 10,
+      "dataset": "vcsum+multi_if",
+      "langs": [
+        "zh"
+      ]
+    },
+    "instruction_following/32k": {
+      "rows": 10,
+      "dataset": "vcsum+multi_if",
+      "langs": [
+        "zh"
+      ]
+    },
+    "long_context/1k": {
+      "rows": 10,
+      "dataset": "longbench_pro:T4",
+      "langs": [
+        "en"
+      ]
+    },
+    "long_context/4k": {
+      "rows": 10,
+      "dataset": "longbench_pro:T4",
+      "langs": [
+        "en"
+      ]
+    },
+    "long_context/32k": {
+      "rows": 10,
+      "dataset": "longbench_pro:T4",
+      "langs": [
+        "en"
+      ]
+    },
+    "math_logic/1k": {
+      "rows": 10,
+      "dataset": "aime_2026+math_500",
+      "langs": [
+        "en"
+      ]
+    },
+    "math_logic/4k": {
+      "rows": 10,
+      "dataset": "aime_2026+math_500",
+      "langs": [
+        "en"
+      ]
+    },
+    "math_logic/32k": {
+      "rows": 10,
+      "dataset": "aime_2026+math_500",
+      "langs": [
+        "en"
+      ]
+    },
+    "coding/1k": {
+      "rows": 10,
+      "dataset": "humaneval",
+      "langs": [
+        "en"
+      ]
+    },
+    "coding/4k": {
+      "rows": 10,
+      "dataset": "longbench_v1:lcc",
+      "langs": [
+        "en"
+      ]
+    },
+    "coding/32k": {
+      "rows": 10,
+      "dataset": "longbench_v1:lcc+repobench",
+      "langs": [
+        "en"
+      ]
+    },
+    "general_agent/1k": {
+      "rows": 10,
+      "dataset": "bfcl_v4",
+      "langs": [
+        "en"
+      ]
+    },
+    "general_agent/4k": {
+      "rows": 10,
+      "dataset": "bfcl_v4",
+      "langs": [
+        "en"
+      ]
+    },
+    "general_agent/32k": {
+      "rows": 10,
+      "dataset": "bfcl_v4",
+      "langs": [
+        "en"
+      ]
+    },
+    "search_agent/1k": {
+      "rows": 10,
+      "dataset": "hotpotqa",
+      "langs": [
+        "en"
+      ]
+    },
+    "search_agent/4k": {
+      "rows": 10,
+      "dataset": "hotpotqa",
+      "langs": [
+        "en"
+      ]
+    },
+    "search_agent/32k": {
+      "rows": 10,
+      "dataset": "longbench_pro:T1+T5",
+      "langs": [
+        "en"
+      ]
+    },
+    "multilingual/1k": {
+      "rows": 10,
+      "dataset": "global_mmlu",
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "multilingual/4k": {
+      "rows": 10,
+      "dataset": "global_mmlu",
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    },
+    "multilingual/32k": {
+      "rows": 10,
+      "dataset": "global_mmlu",
+      "langs": [
+        "ar",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ]
+    }
+  },
+  "stats": {
+    "rows": 240,
+    "cells": 24,
+    "langs": {
+      "en": 173,
+      "zh": 43,
+      "ar": 3,
+      "es": 3,
+      "ko": 3,
+      "de": 3,
+      "ja": 3,
+      "pt": 3,
+      "fr": 3,
+      "ru": 3
+    },
+    "content_chars_1k": {
+      "min": 1736,
+      "median": 7500,
+      "max": 9220
+    },
+    "content_chars_4k": {
+      "min": 6989,
+      "median": 33578,
+      "max": 35959
+    },
+    "content_chars_32k": {
+      "min": 50948,
+      "median": 267363,
+      "max": 357506
+    },
+    "primary_model_tokens": {
+      "1k": {
+        "min": 51,
+        "max": 975
+      },
+      "4k": {
+        "min": 51,
+        "max": 4053
+      },
+      "32k": {
+        "min": 51,
+        "max": 32539
+      }
+    },
+    "evidence_rows": 40
+  },
+  "rows": 240,
+  "rows_sha256": "fe8f84cf895d5ba1b3efe981e73c1a496d13a75351164ce170b3a7c5f41c1b7d"
+}

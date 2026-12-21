@@ -1,0 +1,48 @@
+{
+  "macbook": {
+    "at": "2026-12-09T09:02:43+08:00",
+    "wan": {
+      "phase": "blocked",
+      "at": "2026-12-09T09:00:51+0800",
+      "error": "RuntimeError: Invalid buffer size: 425.83 GiB"
+    },
+    "wan_warmup": {
+      "seconds": 36.853311999992,
+      "steps": [
+        {
+          "step": 1,
+          "timestep": 999.0,
+          "seconds": 11.560846749984194
+        },
+        {
+          "step": 2,
+          "timestep": 900.0,
+          "seconds": 19.096027291030623
+        },
+        {
+          "step": 3,
+          "timestep": 750.0,
+          "seconds": 28.720350083021913
+        },
+        {
+          "step": 4,
+          "timestep": 500.0,
+          "seconds": 36.167164625017904
+        }
+      ],
+      "calls": {
+        "high_noise": 2,
+        "low_noise": 2
+      },
+      "devices": {
+        "high_noise": "mps",
+        "low_noise": "mps"
+      }
+    }
+  },
+  "macmini": {
+    "phase": "blocked",
+    "at": "2026-12-09T10:35:59+0800",
+    "error": "RuntimeError: Invalid buffer size: 425.83 GiB"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "repo": "QuantStack/Wan2.2-T2V-A14B-GGUF",
+  "revision": "73eafba53a1a8f29254e4c77f92e74ea27d7cd6f",
+  "files": [
+    {
+      "rfilename": "HighNoise/Wan2.2-T2V-A14B-HighNoise-Q4_0.gguf",
+      "blobId": "268f509c6be5193a74281bbb8c9aa658d81424b4",
+      "size": 8556458496,
+      "lfs": {
+        "sha256": "3bf215a4b67bf19cab96ecdaa1cf0cc8f66143e33e2b6bbab038e3ab0e48b89a",
+        "size": 8556458496,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "LowNoise/Wan2.2-T2V-A14B-LowNoise-Q4_0.gguf",
+      "blobId": "eea0eb0a39d631a9a473693765ce1e764a9ff4bd",
+      "size": 8556458496,
+      "lfs": {
+        "sha256": "892a353ea21c6d8a55ab558e2f5cc72cc4ab360485b9f328c3bc780aac2d38c1",
+        "size": 8556458496,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

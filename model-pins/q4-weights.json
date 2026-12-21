@@ -1,0 +1,302 @@
+[
+  {
+    "id": "hidream-q4-k-m",
+    "run": "HiDream 文生图，Spark CUDA 与 Mac Metal",
+    "quantization": "GGUF Q4_K_M",
+    "repo": "moonbox-dev/HiDream-O1-Image-GGUF",
+    "revision": "4e73bb62624f36ea8893e514b8982f02bcc82c6f",
+    "page": "https://huggingface.co/moonbox-dev/HiDream-O1-Image-GGUF",
+    "files": [
+      {
+        "file": "hidream-o1-image-Q4_K_M.gguf",
+        "download": "https://huggingface.co/moonbox-dev/HiDream-O1-Image-GGUF/resolve/4e73bb62624f36ea8893e514b8982f02bcc82c6f/hidream-o1-image-Q4_K_M.gguf",
+        "bytes": 5526538080,
+        "sha256": "fdeddf33607b3ae40f49a0df27972e983df0be8b7055edd4bd993ca63a541c01"
+      }
+    ]
+  },
+  {
+    "id": "qwen38-q4-0",
+    "run": "Qwen3.8-27B，Spark CUDA 与 MacBook Metal，llama.cpp b12774",
+    "quantization": "GGUF Q4_0 混合",
+    "repo": "bartowski/Qwen3.8-27B-GGUF",
+    "revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+    "page": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF",
+    "files": [
+      {
+        "file": "Qwen3.8-27B-Q4_0.gguf",
+        "download": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF/resolve/87410e7b9a5c21e6ca70c0c9cc5237de909fe621/Qwen3.8-27B-Q4_0.gguf",
+        "bytes": 16348767968,
+        "sha256": "5eb1de39e9b42aa7f99f1a4fe149d1952cc8103c698cf380b15a43d47e72b7c7"
+      }
+    ]
+  },
+  {
+    "id": "mac-baseline-27b",
+    "run": "Qwen3.8-27B，Mac llama.cpp Metal 历史基线",
+    "quantization": "GGUF Q4_K_M",
+    "repo": "ggml-org/Qwen3.8-27B-GGUF",
+    "revision": "c1869413dece09109e55b7dcc2c77ef382b0d0bd",
+    "page": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF",
+    "files": [
+      {
+        "file": "Qwen3.8-27B-Q4_K_M.gguf",
+        "download": "https://huggingface.co/ggml-org/Qwen3.8-27B-GGUF/resolve/c1869413dece09109e55b7dcc2c77ef382b0d0bd/Qwen3.8-27B-Q4_K_M.gguf",
+        "bytes": 19403684480,
+        "sha256": "d15d4b6de55f662ac40e867702d31afe738d032fa06b829b2b1a21a49d4a48ee"
+      }
+    ]
+  },
+  {
+    "id": "mac-baseline-35b",
+    "run": "Qwen3.6-35B-A3B，Mac llama.cpp Metal 历史基线",
+    "quantization": "GGUF Q4_K_M",
+    "repo": "ggml-org/Qwen3.6-35B-A3B-GGUF",
+    "revision": "52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a",
+    "page": "https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF",
+    "files": [
+      {
+        "file": "Qwen3.6-35B-A3B-Q4_K_M.gguf",
+        "download": "https://huggingface.co/ggml-org/Qwen3.6-35B-A3B-GGUF/resolve/52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a/Qwen3.6-35B-A3B-Q4_K_M.gguf",
+        "bytes": 20542732576,
+        "sha256": "f4ffe03c9139e6a905a5d346f77d9fabdd179367c3280dfd005d1e75ca5ed8c8"
+      }
+    ]
+  },
+  {
+    "id": "mac-qwen3.6-35b",
+    "run": "Qwen3.6-35B-A3B，两台 Mac，oMLX 专家卸载",
+    "quantization": "MLX 4-bit",
+    "repo": "mlx-community/Qwen3.6-35B-A3B-4bit",
+    "revision": "38740b847e4cb78f352aba30aa41c76e08e6eb46",
+    "page": "https://huggingface.co/mlx-community/Qwen3.6-35B-A3B-4bit",
+    "files": []
+  },
+  {
+    "id": "mac-qwen3.8-27b",
+    "run": "Qwen3.8-27B，两台 Mac，oMLX",
+    "quantization": "MLX 4-bit",
+    "repo": "mlx-community/Qwen3.8-27B-4bit",
+    "revision": "b935172e4bb5dcd0543774a34748fb92422e3027",
+    "page": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit",
+    "files": [
+      {
+        "file": "model-00001-of-00003.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit/resolve/b935172e4bb5dcd0543774a34748fb92422e3027/model-00001-of-00003.safetensors",
+        "bytes": 5343268662,
+        "sha256": "6cc1508e96fb5d0865dfd5753a79f4ec60651bf3e2a82844a7e8ae9c60528c0d"
+      },
+      {
+        "file": "model-00002-of-00003.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit/resolve/b935172e4bb5dcd0543774a34748fb92422e3027/model-00002-of-00003.safetensors",
+        "bytes": 5354185130,
+        "sha256": "83f2a20ca8058f486a3634a27faf99587f4cd3c156a83dee34fb99e6ac178670"
+      },
+      {
+        "file": "model-00003-of-00003.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen3.8-27B-4bit/resolve/b935172e4bb5dcd0543774a34748fb92422e3027/model-00003-of-00003.safetensors",
+        "bytes": 5357087557,
+        "sha256": "31b8c91ef899f79efaaa69e3d2c096f6e2ebeb2ff20e29222abbd9ebc79e560a"
+      }
+    ]
+  },
+  {
+    "id": "mac-flash-next-125b",
+    "run": "Flash-Next 125B，两台 Mac，oMLX",
+    "quantization": "oQ4e MTP",
+    "repo": "jundot/Qwen3.8-Flash-Next-oQ4e-mtp",
+    "revision": "b1fed839da5132038abb0e09ebf626064b7f8e21",
+    "page": "https://huggingface.co/jundot/Qwen3.8-Flash-Next-oQ4e-mtp",
+    "files": []
+  },
+  {
+    "id": "mac-qwen4",
+    "run": "Qwen4-35B-A3B，两台 Mac，oMLX",
+    "quantization": "MLX 4-bit text",
+    "repo": "mlx-community/Qwen4-35B-A3B-4bit-text",
+    "revision": "a273992c21ffb7ce7fdfd67c360a6497d5bb364f",
+    "page": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text",
+    "files": [
+      {
+        "file": "model-00001-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00001-of-00007.safetensors",
+        "bytes": 4840536296,
+        "sha256": "5e92b2bce2d6d16b1109e88368a5a9719742e28a30ff00ebe3d8fa8715ffaa46"
+      },
+      {
+        "file": "model-00002-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00002-of-00007.safetensors",
+        "bytes": 5040107375,
+        "sha256": "6394247eb54b945dd0d29cd29fc77a26573575d419c73c8b8075d63b89e89cbd"
+      },
+      {
+        "file": "model-00003-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00003-of-00007.safetensors",
+        "bytes": 5309039490,
+        "sha256": "677267e5808516df50aacf7ea9b388156901aac6b70c77a781708c6fe4c421bd"
+      },
+      {
+        "file": "model-00004-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00004-of-00007.safetensors",
+        "bytes": 5269865294,
+        "sha256": "cab1e494c925968c31be7502034576f4046c26e71fc23ee6f59a40063317c229"
+      },
+      {
+        "file": "model-00005-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00005-of-00007.safetensors",
+        "bytes": 5266925558,
+        "sha256": "cce33105d02b5ce64e8d4d45ddda0e90c760be25c1c683255510d903691ba8c2"
+      },
+      {
+        "file": "model-00006-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00006-of-00007.safetensors",
+        "bytes": 5249237216,
+        "sha256": "b5d7e2e6108abaa40c663dda2b61ea10a34e82e9e82387db1c611dddbe5213cd"
+      },
+      {
+        "file": "model-00007-of-00007.safetensors",
+        "download": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text/resolve/a273992c21ffb7ce7fdfd67c360a6497d5bb364f/model-00007-of-00007.safetensors",
+        "bytes": 286064946,
+        "sha256": "e67148039afee90972be78f4b73f0adcdbfc5d78d30561e8c5d018380d0ce8f9"
+      }
+    ]
+  },
+  {
+    "id": "spark-quark-35b",
+    "run": "qwen3.6-35b，Spark 整数 4 位档",
+    "quantization": "Quark INT4 G32 GGUF",
+    "repo": "amd/Qwen3.6-35B-A3B-Quark-INT4-G32-GGUF",
+    "revision": "bef6b992be4d0a01c546a5c73b5b4215d66605a5",
+    "page": "https://huggingface.co/amd/Qwen3.6-35B-A3B-Quark-INT4-G32-GGUF",
+    "files": [
+      {
+        "file": "gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00001-of-00003.gguf",
+        "download": "https://huggingface.co/amd/Qwen3.6-35B-A3B-Quark-INT4-G32-GGUF/resolve/bef6b992be4d0a01c546a5c73b5b4215d66605a5/gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00001-of-00003.gguf",
+        "bytes": 7899928672,
+        "sha256": "093bd276e6073ef835e7fc053b281e443f076a034f0f4d99cb1d9678d8dcf0df"
+      },
+      {
+        "file": "gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00002-of-00003.gguf",
+        "download": "https://huggingface.co/amd/Qwen3.6-35B-A3B-Quark-INT4-G32-GGUF/resolve/bef6b992be4d0a01c546a5c73b5b4215d66605a5/gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00002-of-00003.gguf",
+        "bytes": 7980542240,
+        "sha256": "408eb5a1aac7c08ae6275d153731c83f3bddfaff9942ac5363b3f6c0107b145b"
+      },
+      {
+        "file": "gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00003-of-00003.gguf",
+        "download": "https://huggingface.co/amd/Qwen3.6-35B-A3B-Quark-INT4-G32-GGUF/resolve/bef6b992be4d0a01c546a5c73b5b4215d66605a5/gguf-q4_0/qwen36-35b-a3b-int4-q4_0-q4_0-q4_0-00003-of-00003.gguf",
+        "bytes": 5304351168,
+        "sha256": "8b1b4b3421ed5e3ad71c378bf156e0ce6925b85c5da2ce62617069bca3ecedc8"
+      }
+    ]
+  },
+  {
+    "id": "spark-flash-iq4-xs",
+    "run": "flash-next-125b，Spark 整数 4 位档",
+    "quantization": "GGUF IQ4_XS",
+    "repo": "bartowski/Qwen3.8-Flash-Next-GGUF",
+    "revision": "db3a185731e162be9ffa4d52d20d7509939e60e8",
+    "page": "https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF",
+    "files": [
+      {
+        "file": "Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00001-of-00003.gguf",
+        "download": "https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF/resolve/db3a185731e162be9ffa4d52d20d7509939e60e8/Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00001-of-00003.gguf",
+        "bytes": 39662884992,
+        "sha256": "fc77e3c8ea2b43f7a8a644b54e4edb646cabc139b7ff16e22840d509d2fd89e6"
+      },
+      {
+        "file": "Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00002-of-00003.gguf",
+        "download": "https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF/resolve/db3a185731e162be9ffa4d52d20d7509939e60e8/Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00002-of-00003.gguf",
+        "bytes": 39599783328,
+        "sha256": "43e84f8e3a211be8bb56f0d4d95f9bab2a98198298297f7f944426f347cb4083"
+      },
+      {
+        "file": "Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00003-of-00003.gguf",
+        "download": "https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF/resolve/db3a185731e162be9ffa4d52d20d7509939e60e8/Qwen3.8-Flash-Next-IQ4_XS/Qwen3.8-Flash-Next-IQ4_XS-00003-of-00003.gguf",
+        "bytes": 18419167360,
+        "sha256": "a806a0382ea6f043b9180baa12956ee8aa2121fdd385dee0d613727e1ddd08b5"
+      }
+    ]
+  },
+  {
+    "id": "spark-qwen4",
+    "run": "qwen4-35b，Spark 整数 4 位档",
+    "quantization": "GGUF UD-IQ4_XS",
+    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "revision": "baa46a43ed24a6d0a8f058087cab2cae7f4e84cd",
+    "page": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "files": [
+      {
+        "file": "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "download": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/baa46a43ed24a6d0a8f058087cab2cae7f4e84cd/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "bytes": 20516282464,
+        "sha256": "513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c"
+      },
+      {
+        "file": "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+        "download": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/baa46a43ed24a6d0a8f058087cab2cae7f4e84cd/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+        "bytes": 11520258240,
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+      }
+    ]
+  },
+  {
+    "id": "wan-q4-0",
+    "run": "Wan2.2 高低噪双去噪器，Spark 量化正式样片",
+    "quantization": "GGUF Q4_0",
+    "repo": "QuantStack/Wan2.2-T2V-A14B-GGUF",
+    "revision": "73eafba53a1a8f29254e4c77f92e74ea27d7cd6f",
+    "page": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF",
+    "files": [
+      {
+        "file": "HighNoise/Wan2.2-T2V-A14B-HighNoise-Q4_0.gguf",
+        "download": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/resolve/73eafba53a1a8f29254e4c77f92e74ea27d7cd6f/HighNoise/Wan2.2-T2V-A14B-HighNoise-Q4_0.gguf",
+        "bytes": 8556458496,
+        "sha256": "3bf215a4b67bf19cab96ecdaa1cf0cc8f66143e33e2b6bbab038e3ab0e48b89a"
+      },
+      {
+        "file": "LowNoise/Wan2.2-T2V-A14B-LowNoise-Q4_0.gguf",
+        "download": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/resolve/73eafba53a1a8f29254e4c77f92e74ea27d7cd6f/LowNoise/Wan2.2-T2V-A14B-LowNoise-Q4_0.gguf",
+        "bytes": 8556458496,
+        "sha256": "892a353ea21c6d8a55ab558e2f5cc72cc4ab360485b9f328c3bc780aac2d38c1"
+      }
+    ]
+  },
+  {
+    "id": "wan-q4-k-m",
+    "run": "Wan2.2 高低噪双去噪器，格式核验",
+    "quantization": "GGUF Q4_K_M",
+    "repo": "QuantStack/Wan2.2-T2V-A14B-GGUF",
+    "revision": "73eafba53a1a8f29254e4c77f92e74ea27d7cd6f",
+    "page": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF",
+    "files": [
+      {
+        "file": "HighNoise/Wan2.2-T2V-A14B-HighNoise-Q4_K_M.gguf",
+        "download": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/resolve/73eafba53a1a8f29254e4c77f92e74ea27d7cd6f/HighNoise/Wan2.2-T2V-A14B-HighNoise-Q4_K_M.gguf",
+        "bytes": 9650090496,
+        "sha256": "e0c490c6e316fd91ff52034e4ca66b825717e33ff11624585c0ccfcb5d410c59"
+      },
+      {
+        "file": "LowNoise/Wan2.2-T2V-A14B-LowNoise-Q4_K_M.gguf",
+        "download": "https://huggingface.co/QuantStack/Wan2.2-T2V-A14B-GGUF/resolve/73eafba53a1a8f29254e4c77f92e74ea27d7cd6f/LowNoise/Wan2.2-T2V-A14B-LowNoise-Q4_K_M.gguf",
+        "bytes": 9650090496,
+        "sha256": "091a5bae02e14aa016bc9b10a7892efda4c629346b81c5dcebbe30ea2ac8923a"
+      }
+    ]
+  },
+  {
+    "id": "spark-inferssd-35b",
+    "run": "Qwen3.6-35B-A3B，Spark InferSSD 专家 SSD 按需",
+    "quantization": "GGUF UD-Q4_K_XL",
+    "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+    "revision": "main",
+    "page": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF",
+    "files": [
+      {
+        "file": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+        "download": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/resolve/main/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+        "bytes": 22360456160
+      }
+    ],
+    "note": "实测用 ModelScope 镜像提交 a2a9fd3585d658243e64acd133f247980392f82b，Hugging Face main 为对应文件入口。"
+  }
+]

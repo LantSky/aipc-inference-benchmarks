@@ -1,0 +1,141 @@
+{
+  "campaign": "macbook-m5-20261205-094636-stage1",
+  "dataset_sha256": "fe8f84cf895d5ba1b3efe981e73c1a496d13a75351164ce170b3a7c5f41c1b7d",
+  "models": {
+    "qwen36-35b": {
+      "weight_file_bytes": 20402204271,
+      "weight_repo": "mlx-community/Qwen3.6-35B-A3B-4bit",
+      "weight_revision": "38740b847e4cb78f352aba30aa41c76e08e6eb46",
+      "exit_code": 0,
+      "lengths": {
+        "1024": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 2509.3465209999977,
+          "tpot_p50_ms": 45.85323300000022,
+          "whole_system_baseline_bytes": 10393559040,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 19332136960,
+          "whole_system_peak_increase_bytes": 8938577920,
+          "process_footprint_peak_bytes": 9175961152,
+          "process_ssd_read_bytes_p50": 6054447104.0,
+          "process_ssd_read_positive": 80,
+          "expert_hits_p50": 15315.0,
+          "expert_misses_p50": 9886.5,
+          "swap_delta_bytes_max": 0
+        },
+        "4096": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 6460.517687499987,
+          "tpot_p50_ms": 45.86687583673433,
+          "whole_system_baseline_bytes": 10393559040,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 20160839680,
+          "whole_system_peak_increase_bytes": 9767280640,
+          "process_footprint_peak_bytes": 9884569296,
+          "process_ssd_read_bytes_p50": 13028564992.0,
+          "process_ssd_read_positive": 80,
+          "expert_hits_p50": 18422.0,
+          "expert_misses_p50": 17008.5,
+          "swap_delta_bytes_max": 0
+        },
+        "32768": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 56726.331187499905,
+          "tpot_p50_ms": 57.690730448976694,
+          "whole_system_baseline_bytes": 10393559040,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 21161787392,
+          "whole_system_peak_increase_bytes": 10768228352,
+          "process_footprint_peak_bytes": 10525970248,
+          "process_ssd_read_bytes_p50": 93706393600.0,
+          "process_ssd_read_positive": 80,
+          "expert_hits_p50": 54846.0,
+          "expert_misses_p50": 109028.5,
+          "swap_delta_bytes_max": 0
+        }
+      },
+      "deployment": "SSD expert reads with 25% allocated cache",
+      "main_table_eligibility": "ssd_fallback_evidence_for_tested_25pct_profile"
+    },
+    "qwen38-27b": {
+      "weight_file_bytes": 16348767968,
+      "weight_repo": "bartowski/Qwen3.8-27B-GGUF",
+      "weight_revision": "87410e7b9a5c21e6ca70c0c9cc5237de909fe621",
+      "exit_code": 0,
+      "lengths": {
+        "1024": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 5390.698354499989,
+          "tpot_p50_ms": 134.84693028571508,
+          "whole_system_baseline_bytes": 10073718784,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 28841721856,
+          "whole_system_peak_increase_bytes": 18768003072,
+          "process_footprint_peak_bytes": 2520921960
+        },
+        "4096": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 21894.806229499976,
+          "tpot_p50_ms": 137.18120153061025,
+          "whole_system_baseline_bytes": 10073718784,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 28846981120,
+          "whole_system_peak_increase_bytes": 18773262336,
+          "process_footprint_peak_bytes": 2530457448
+        },
+        "32768": {
+          "expected": 80,
+          "request_valid": 80,
+          "ttft_valid": 80,
+          "tpot_valid": 79,
+          "statuses": {
+            "ok": 80
+          },
+          "not_run": 0,
+          "ttft_p50_ms": 211086.39343750017,
+          "tpot_p50_ms": 156.5307083469355,
+          "whole_system_baseline_bytes": 10073718784,
+          "whole_system_memory_valid": 80,
+          "whole_system_peak_bytes": 29303455744,
+          "whole_system_peak_increase_bytes": 19229736960,
+          "process_footprint_peak_bytes": 2607937384
+        }
+      }
+    }
+  }
+}
